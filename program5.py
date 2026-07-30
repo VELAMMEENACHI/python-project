@@ -1,0 +1,8 @@
+name=input("Enter your name --  ")
+reg_no=input("Enter your number -- ")
+print(f"name :{name}")
+print(f"regno :{reg_no}")
+print(f"______________")
+print(f"NICHE")
+print(f"______________")
+print(f"26 _ may_2026")
